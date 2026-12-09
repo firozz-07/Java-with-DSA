@@ -1,10 +1,21 @@
-import java.util.Scanner;
-
+interface B{
+  void display();
+}
+interface C{
+  void show();
+}
+class A implements B,C{
+  public void display(){
+    System.out.println(("sherrr"));
+  }
+  public void show(){
+    System.out.println(("sheerrniii"));
+  }
+}
 public class practice{
   public static void main(String[] args) {
-    Scanner sc=new Scanner(System.in);
-    System.out.println("enter a num");
-    int num=sc.nextInt();
-    System.out.println(num>10?"yess"+num:"nooo");
+A ojb=new A();
+ojb.display();
+ojb.show();
   }
 }
